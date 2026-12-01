@@ -1034,4 +1034,2536 @@ footer.site-footer {
 
 .footer-icons a:hover {
     color: var(--accent-orange);
+}  
+
+@media (max-width: 992px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero-logo {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .tabs-illustration {
+        grid-column: 2;
+    }
+
+    .feature-grid,
+    .standard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .levels-grid,
+    .teams-grid {
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar-grid {
+        grid-template-columns: 1fr auto;
+    }
+
+    .nav-menu {
+        grid-column: 1 / -1;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-logo {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .tabs-section,
+    .sublist-section,
+    .standard-section,
+    .awesome-section,
+    .levels-section,
+    .teams-section,
+    .contact-section {
+        padding: 65px 0;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 85px;
+    }
+
+    .tabs-illustration {
+        grid-column: 1;
+    }
+
+    .inner-grid-2,
+    .feature-grid,
+    .standard-grid,
+    .pros-cons-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awesome-grid,
+    .levels-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .axit-textarea {
+        min-height: 130px;
+    }
+
+    .conclusion-banner {
+        padding: 60px 20px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-logo {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        text-align: center;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 85px);
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nplf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-number {
+        font-size: 38px;
+    }
+
+    .author-box {
+        grid-template-columns: 48px 1fr;
+    }
+
+    .author-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .divider-orange,
+    .divider-white {
+        width: 50px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 21px;
+    }
+
+    .contact-submit .btn-orange {
+        width: 100%;
+    }
+
+}@media (max-width: 992px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero-logo {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .tabs-illustration {
+        grid-column: 2;
+    }
+
+    .feature-grid,
+    .standard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .levels-grid,
+    .teams-grid {
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar-grid {
+        grid-template-columns: 1fr auto;
+    }
+
+    .nav-menu {
+        grid-column: 1 / -1;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-logo {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .tabs-section,
+    .sublist-section,
+    .standard-section,
+    .awesome-section,
+    .levels-section,
+    .teams-section,
+    .contact-section {
+        padding: 65px 0;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 85px;
+    }
+
+    .tabs-illustration {
+        grid-column: 1;
+    }
+
+    .inner-grid-2,
+    .feature-grid,
+    .standard-grid,
+    .pros-cons-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awesome-grid,
+    .levels-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .axit-textarea {
+        min-height: 130px;
+    }
+
+    .conclusion-banner {
+        padding: 60px 20px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-logo {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        text-align: center;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 85px);
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nplf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-number {
+        font-size: 38px;
+    }
+
+    .author-box {
+        grid-template-columns: 48px 1fr;
+    }
+
+    .author-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .divider-orange,
+    .divider-white {
+        width: 50px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 21px;
+    }
+
+    .contact-submit .btn-orange {
+        width: 100%;
+    }
+
+}@media (max-width: 992px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero-logo {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .tabs-illustration {
+        grid-column: 2;
+    }
+
+    .feature-grid,
+    .standard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .levels-grid,
+    .teams-grid {
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar-grid {
+        grid-template-columns: 1fr auto;
+    }
+
+    .nav-menu {
+        grid-column: 1 / -1;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-logo {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .tabs-section,
+    .sublist-section,
+    .standard-section,
+    .awesome-section,
+    .levels-section,
+    .teams-section,
+    .contact-section {
+        padding: 65px 0;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 85px;
+    }
+
+    .tabs-illustration {
+        grid-column: 1;
+    }
+
+    .inner-grid-2,
+    .feature-grid,
+    .standard-grid,
+    .pros-cons-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awesome-grid,
+    .levels-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .axit-textarea {
+        min-height: 130px;
+    }
+
+    .conclusion-banner {
+        padding: 60px 20px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-logo {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        text-align: center;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 85px);
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nplf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-number {
+        font-size: 38px;
+    }
+
+    .author-box {
+        grid-template-columns: 48px 1fr;
+    }
+
+    .author-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .divider-orange,
+    .divider-white {
+        width: 50px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 21px;
+    }
+
+    .contact-submit .btn-orange {
+        width: 100%;
+    }
+
+}@media (max-width: 992px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero-logo {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .tabs-illustration {
+        grid-column: 2;
+    }
+
+    .feature-grid,
+    .standard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .levels-grid,
+    .teams-grid {
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar-grid {
+        grid-template-columns: 1fr auto;
+    }
+
+    .nav-menu {
+        grid-column: 1 / -1;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-logo {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .tabs-section,
+    .sublist-section,
+    .standard-section,
+    .awesome-section,
+    .levels-section,
+    .teams-section,
+    .contact-section {
+        padding: 65px 0;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 85px;
+    }
+
+    .tabs-illustration {
+        grid-column: 1;
+    }
+
+    .inner-grid-2,
+    .feature-grid,
+    .standard-grid,
+    .pros-cons-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awesome-grid,
+    .levels-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .axit-textarea {
+        min-height: 130px;
+    }
+
+    .conclusion-banner {
+        padding: 60px 20px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-logo {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        text-align: center;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 85px);
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nplf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-number {
+        font-size: 38px;
+    }
+
+    .author-box {
+        grid-template-columns: 48px 1fr;
+    }
+
+    .author-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .divider-orange,
+    .divider-white {
+        width: 50px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 21px;
+    }
+
+    .contact-submit .btn-orange {
+        width: 100%;
+    }
+
+}@media (max-width: 992px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero-logo {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .tabs-illustration {
+        grid-column: 2;
+    }
+
+    .feature-grid,
+    .standard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .levels-grid,
+    .teams-grid {
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar-grid {
+        grid-template-columns: 1fr auto;
+    }
+
+    .nav-menu {
+        grid-column: 1 / -1;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-logo {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .tabs-section,
+    .sublist-section,
+    .standard-section,
+    .awesome-section,
+    .levels-section,
+    .teams-section,
+    .contact-section {
+        padding: 65px 0;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 85px;
+    }
+
+    .tabs-illustration {
+        grid-column: 1;
+    }
+
+    .inner-grid-2,
+    .feature-grid,
+    .standard-grid,
+    .pros-cons-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awesome-grid,
+    .levels-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .axit-textarea {
+        min-height: 130px;
+    }
+
+    .conclusion-banner {
+        padding: 60px 20px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-logo {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        text-align: center;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 85px);
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nplf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-number {
+        font-size: 38px;
+    }
+
+    .author-box {
+        grid-template-columns: 48px 1fr;
+    }
+
+    .author-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .divider-orange,
+    .divider-white {
+        width: 50px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 21px;
+    }
+
+    .contact-submit .btn-orange {
+        width: 100%;
+    }
+
+}@media (max-width: 992px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero-logo {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .tabs-illustration {
+        grid-column: 2;
+    }
+
+    .feature-grid,
+    .standard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .levels-grid,
+    .teams-grid {
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar-grid {
+        grid-template-columns: 1fr auto;
+    }
+
+    .nav-menu {
+        grid-column: 1 / -1;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-logo {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .tabs-section,
+    .sublist-section,
+    .standard-section,
+    .awesome-section,
+    .levels-section,
+    .teams-section,
+    .contact-section {
+        padding: 65px 0;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 85px;
+    }
+
+    .tabs-illustration {
+        grid-column: 1;
+    }
+
+    .inner-grid-2,
+    .feature-grid,
+    .standard-grid,
+    .pros-cons-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awesome-grid,
+    .levels-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .axit-textarea {
+        min-height: 130px;
+    }
+
+    .conclusion-banner {
+        padding: 60px 20px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-logo {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        text-align: center;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 85px);
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nplf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-number {
+        font-size: 38px;
+    }
+
+    .author-box {
+        grid-template-columns: 48px 1fr;
+    }
+
+    .author-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .divider-orange,
+    .divider-white {
+        width: 50px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 21px;
+    }
+
+    .contact-submit .btn-orange {
+        width: 100%;
+    }
+
+}@media (max-width: 992px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero-logo {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .tabs-illustration {
+        grid-column: 2;
+    }
+
+    .feature-grid,
+    .standard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .levels-grid,
+    .teams-grid {
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar-grid {
+        grid-template-columns: 1fr auto;
+    }
+
+    .nav-menu {
+        grid-column: 1 / -1;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-logo {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .tabs-section,
+    .sublist-section,
+    .standard-section,
+    .awesome-section,
+    .levels-section,
+    .teams-section,
+    .contact-section {
+        padding: 65px 0;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 85px;
+    }
+
+    .tabs-illustration {
+        grid-column: 1;
+    }
+
+    .inner-grid-2,
+    .feature-grid,
+    .standard-grid,
+    .pros-cons-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awesome-grid,
+    .levels-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .axit-textarea {
+        min-height: 130px;
+    }
+
+    .conclusion-banner {
+        padding: 60px 20px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-logo {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        text-align: center;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 85px);
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nplf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-number {
+        font-size: 38px;
+    }
+
+    .author-box {
+        grid-template-columns: 48px 1fr;
+    }
+
+    .author-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .divider-orange,
+    .divider-white {
+        width: 50px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 21px;
+    }
+
+    .contact-submit .btn-orange {
+        width: 100%;
+    }
+
+}@media (max-width: 992px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero-logo {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .tabs-illustration {
+        grid-column: 2;
+    }
+
+    .feature-grid,
+    .standard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .levels-grid,
+    .teams-grid {
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar-grid {
+        grid-template-columns: 1fr auto;
+    }
+
+    .nav-menu {
+        grid-column: 1 / -1;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-logo {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .tabs-section,
+    .sublist-section,
+    .standard-section,
+    .awesome-section,
+    .levels-section,
+    .teams-section,
+    .contact-section {
+        padding: 65px 0;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 85px;
+    }
+
+    .tabs-illustration {
+        grid-column: 1;
+    }
+
+    .inner-grid-2,
+    .feature-grid,
+    .standard-grid,
+    .pros-cons-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awesome-grid,
+    .levels-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .axit-textarea {
+        min-height: 130px;
+    }
+
+    .conclusion-banner {
+        padding: 60px 20px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-logo {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        text-align: center;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 85px);
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nplf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-number {
+        font-size: 38px;
+    }
+
+    .author-box {
+        grid-template-columns: 48px 1fr;
+    }
+
+    .author-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .divider-orange,
+    .divider-white {
+        width: 50px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 21px;
+    }
+
+    .contact-submit .btn-orange {
+        width: 100%;
+    }
+
+}@media (max-width: 992px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero-logo {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .tabs-illustration {
+        grid-column: 2;
+    }
+
+    .feature-grid,
+    .standard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .levels-grid,
+    .teams-grid {
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar-grid {
+        grid-template-columns: 1fr auto;
+    }
+
+    .nav-menu {
+        grid-column: 1 / -1;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-logo {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .tabs-section,
+    .sublist-section,
+    .standard-section,
+    .awesome-section,
+    .levels-section,
+    .teams-section,
+    .contact-section {
+        padding: 65px 0;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 85px;
+    }
+
+    .tabs-illustration {
+        grid-column: 1;
+    }
+
+    .inner-grid-2,
+    .feature-grid,
+    .standard-grid,
+    .pros-cons-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awesome-grid,
+    .levels-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .axit-textarea {
+        min-height: 130px;
+    }
+
+    .conclusion-banner {
+        padding: 60px 20px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-logo {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        text-align: center;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 85px);
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nplf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-number {
+        font-size: 38px;
+    }
+
+    .author-box {
+        grid-template-columns: 48px 1fr;
+    }
+
+    .author-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .divider-orange,
+    .divider-white {
+        width: 50px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 21px;
+    }
+
+    .contact-submit .btn-orange {
+        width: 100%;
+    }
+
+}@media (max-width: 992px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero-logo {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .tabs-illustration {
+        grid-column: 2;
+    }
+
+    .feature-grid,
+    .standard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .levels-grid,
+    .teams-grid {
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar-grid {
+        grid-template-columns: 1fr auto;
+    }
+
+    .nav-menu {
+        grid-column: 1 / -1;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-logo {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .tabs-section,
+    .sublist-section,
+    .standard-section,
+    .awesome-section,
+    .levels-section,
+    .teams-section,
+    .contact-section {
+        padding: 65px 0;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 85px;
+    }
+
+    .tabs-illustration {
+        grid-column: 1;
+    }
+
+    .inner-grid-2,
+    .feature-grid,
+    .standard-grid,
+    .pros-cons-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awesome-grid,
+    .levels-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .axit-textarea {
+        min-height: 130px;
+    }
+
+    .conclusion-banner {
+        padding: 60px 20px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-logo {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        text-align: center;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 85px);
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nplf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-number {
+        font-size: 38px;
+    }
+
+    .author-box {
+        grid-template-columns: 48px 1fr;
+    }
+
+    .author-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .divider-orange,
+    .divider-white {
+        width: 50px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 21px;
+    }
+
+    .contact-submit .btn-orange {
+        width: 100%;
+    }
+
+}@media (max-width: 992px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero-logo {
+        font-size: 44px;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .tabs-illustration {
+        grid-column: 2;
+    }
+
+    .feature-grid,
+    .standard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .levels-grid,
+    .teams-grid {
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar-grid {
+        grid-template-columns: 1fr auto;
+    }
+
+    .nav-menu {
+        grid-column: 1 / -1;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-logo {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .hero-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    .tabs-section,
+    .sublist-section,
+    .standard-section,
+    .awesome-section,
+    .levels-section,
+    .teams-section,
+    .contact-section {
+        padding: 65px 0;
+    }
+
+    .tabs-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 85px;
+    }
+
+    .tabs-illustration {
+        grid-column: 1;
+    }
+
+    .inner-grid-2,
+    .feature-grid,
+    .standard-grid,
+    .pros-cons-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awesome-grid,
+    .levels-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .axit-textarea {
+        min-height: 130px;
+    }
+
+    .conclusion-banner {
+        padding: 60px 20px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-logo {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        text-align: center;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .tab-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 85px);
+    }
+
+    .strip-badges {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nplf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-number {
+        font-size: 38px;
+    }
+
+    .author-box {
+        grid-template-columns: 48px 1fr;
+    }
+
+    .author-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .divider-orange,
+    .divider-white {
+        width: 50px;
+    }
+
+    .conclusion-banner h2 {
+        font-size: 21px;
+    }
+
+    .contact-submit .btn-orange {
+        width: 100%;
+    }
+
 }
